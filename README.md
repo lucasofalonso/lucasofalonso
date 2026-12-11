@@ -1,30 +1,38 @@
-# A physicist coding | ML & Data Science
+# Lucas Alonso | ML | Data Science | LLMs | AI
 
-Physicist and postdoctoral researcher at UFMG, collaborating with UFRJ on machine learning applied to genomic data. My work combines bioinformatics, data pipelines, predictive modeling, and research assistants using LLMs.
+Physicist and postdoctoral researcher at UFMG, working in collaboration with a UFRJ laboratory on machine learning applied to genomic data. I develop data workflows, evaluate statistical and machine learning models, and build research applications with LLMs. My current work also includes technical coordination and student mentoring.
 
-## LLMs & AI Agents
+## 🧠 Machine Learning & Data Pipelines
 
-- 🧬 [**C. auris Clade Assistant**](https://github.com/lucasofalonso/cauris-clade-assistant)  
-  LLM/RAG research assistant for exploring results from a *Candida auris* genomic-surveillance pipeline. Combines hybrid lexical and vector retrieval, structured queries over exported genomic results, answers with source references, and a Streamlit interface. Includes retrieval benchmarking on 345 generated questions, prompt comparison, and answer evaluation.
+- 🧬 [**Candida auris Clade Identification**](https://github.com/lucasofalonso/clade-clustering)  
+  Research prototype covering genomic data acquisition, quality control, SNP processing, PCA, clustering, and allelic-signature classification. Includes cross-validation, hold-out genomes, and an independent external validation panel. Developed in staged notebooks, with reusable components being extracted into a Python package.
 
-## Machine Learning & Neural Networks
+- 🪙 [**Crypto Regime Copilot**](https://github.com/lucasofalonso/crypto-regime-copilot) — in development  
+  Market-data pipeline and RAG application for Bitcoin and Ethereum. Combines Parquet snapshots, data validation, versioned indicators, transactional loading into PostgreSQL, and semantic retrieval with pgvector. PostgreSQL runs with Docker Compose. Predictive modeling and MLflow experiment tracking are planned.
 
-- 🌎 [**Dynamics of Seismic Regimes**](https://github.com/lucasofalonso/seismic-regime-dynamics)  
-  Identifying emergent seismic regimes using Unsupervised Learning, Markov Chains, and Deep Learning. The pipeline applies K-Means clustering on temporal feature spaces (energy, rate, spatial dispersion) to uncover distinct seismic macrostates, models their dynamics via Markov transition matrices, and evaluates regime predictability with a 1D CNN. Includes sensitivity analysis across multiple temporal scales, formal memoryless testing (KS), and regional analysis of the Indonesia/Sumatra subduction zone. Data is ingested from the USGS API and stored in SQLite for structured querying.  
-  📊 [Interactive 3D/Map — case study](https://lucasofalonso.github.io/seismic-regime-dynamics/reports/clusters_map_mag4p5_2026_06_6m.html)
+- 🌎 [**Seismic Regime Dynamics**](https://github.com/lucasofalonso/seismic-regime-dynamics)  
+  Analysis of seismic time series using USGS data, SQLite, temporal feature engineering, PCA, and K-Means. Studies regime transitions with Markov chains, sensitivity analysis, statistical tests, and a 1D CNN.  
+  [Interactive map and case study](https://lucasofalonso.github.io/seismic-regime-dynamics/reports/clusters_map_mag4p5_2026_06_6m.html)
 
 - 🔬 [**Splice-Junction Classification**](https://github.com/lucasofalonso/splice-junction-classification)  
-  Comparative study of Logistic Regression, MLP, and 1D CNN for identifying splice-junction regions in DNA sequences. Features one-hot encoding of nucleotide sequences, stratified evaluation with F1-macro, and a discussion of why convolutional architectures are naturally suited for local motif detection in biological sequences.
+  Comparison of logistic regression, MLP, and 1D CNN for classifying DNA splice junctions. Uses one-hot encoding, a shared stratified train/test split, F1-macro, confusion matrices, and ROC curves with scikit-learn and TensorFlow/Keras.
 
-## 🚧 Projects in Development
+## 🤖 LLMs & Research Applications
+- 📚 [**Bibliometric RAG Assistant - Oráculo**](https://github.com/lucasofalonso/bibliometric-rag-assistant)  
+  Research application for literature collection and screening. Integrates PubMed and Crossref, PostgreSQL persistence, Pydantic-validated agent tools, and a Gradio interface. Supports versioned screening criteria, auditable reviewer decisions, and blind AI suggestions. Retrieval-augmented question answering over the selected literature is planned.
 
-- 📚 [**Bibliometric RAG Assistant**](https://github.com/lucasofalonso/bibliometric-rag-assistant)  
-  Research assistant for bibliometric analysis and scientific literature exploration. Combines PubMed data ingestion, Crossref metadata enrichment, SQLite storage, and an LLM agent with typed tools for bibliographic queries. Ongoing development includes additional data sources and RAG for answering questions grounded in the collected literature.
+- 🧫 [**C. auris Clade Assistant**](https://github.com/lucasofalonso/cauris-clade-assistant)  
+  Streamlit research assistant over exported genomic-analysis results. Combines hybrid lexical/vector retrieval, structured queries over CSV/JSON artifacts, and answers with source references. Includes retrieval evaluation on 345 generated questions, prompt comparison, and answer evaluation.
 
-## Publications
+## 🎓 Teaching & Knowledge Sharing
 
-- **Enhancement of Electric Drive in Silicon Quantum Dots with Electric Quadrupole Spin Resonance** – *Physical Review Research*, 2025.  
-  🔗 [DOI/Link](https://doi.org/10.1103/gk5h-l7q4)
+- 👨‍🏫 [**Machine Learning Applied to Biology - Workshop**](https://github.com/lucasofalonso/workshop-ml-biologia)  
+  Materials from a workshop I taught on regression, classification, and unsupervised learning using biological datasets. Includes a notebook that can be run in Google Colab.
 
-- **Multipole Approach to the Dynamical Casimir Effect with Finite-Size Scatterers** – *Entropy*, 2024.  
-  🔗 [DOI/Link](https://www.mdpi.com/1099-4300/26/3/251)
+## 📄 Selected Publications
+
+- **Enhancement of Electric Drive in Silicon Quantum Dots with Electric Quadrupole Spin Resonance** — *Physical Review Research*, 2025.  
+  [Article](https://doi.org/10.1103/gk5h-l7q4)
+
+- **Multipole Approach to the Dynamical Casimir Effect with Finite-Size Scatterers** — *Entropy*, 2024.  
+  [Article](https://doi.org/10.3390/e26030251)
